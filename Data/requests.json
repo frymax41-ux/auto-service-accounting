@@ -1,0 +1,58 @@
+[
+  {
+    "id": "7ce59420-051c-44ef-8d9b-24dfa55de402",
+    "title": "Замена масла и фильтров",
+    "authorName": "Иван Петров",
+    "car": "Lada Vesta",
+    "plate": "А123ВС750",
+    "mechanic": "А. Соколов",
+    "cost": 4500,
+    "status": "Done",
+    "priority": "Normal",
+    "phone": "",
+    "description": "Замена масла и фильтров",
+    "createdAt": "2026-11-27T10:00:00"
+  },
+  {
+    "id": "74d8e79d-52f2-4add-a500-8ec64f446adf",
+    "title": "Диагностика тормозов",
+    "authorName": "Анна Смирнова",
+    "car": "Kia Rio",
+    "plate": "В456КМ750",
+    "mechanic": "Д. Орлов",
+    "cost": 3500,
+    "status": "InProgress",
+    "priority": "High",
+    "phone": "",
+    "description": "Диагностика тормозов",
+    "createdAt": "2026-11-27T10:00:00"
+  },
+  {
+    "id": "84c99121-4cc6-4f64-a34f-895d1d771778",
+    "title": "Ремонт подвески",
+    "authorName": "Олег Волков",
+    "car": "Hyundai Solaris",
+    "plate": "М789ОР750",
+    "mechanic": "А. Соколов",
+    "cost": 12800,
+    "status": "New",
+    "priority": "Normal",
+    "phone": "",
+    "description": "Ремонт подвески",
+    "createdAt": "2026-11-27T10:00:00"
+  },
+  {
+    "id": "4430e376-9fc1-4269-a632-be023b028700",
+    "title": "Шиномонтаж",
+    "authorName": "Мария Кузнецова",
+    "car": "Renault Logan",
+    "plate": "К321ТУ750",
+    "mechanic": "Д. Орлов",
+    "cost": 3200,
+    "status": "New",
+    "priority": "Low",
+    "phone": "",
+    "description": "Шиномонтаж",
+    "createdAt": "2026-11-27T10:00:00"
+  }
+]
